@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kanban Simples</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="kanban-container">
+        <header class="header">
+            <h1 id="headerTitle">Kanban Flow</h1> <button id="clearAllBtn" class="btn-danger">🗑️ Limpar Tudo</button>
+        </header>
+
+        <div class="task-form">
+            <input type="text" id="taskInput" placeholder="Nova tarefa...">
+            <select id="statusSelect">
+                <option value="todo">📝 A fazer</option>
+                <option value="doing">⚙️ Em curso</option>
+                <option value="done">✅ Feito</option>
+            </select>
+            <button id="addBtn" class="btn-add">Adicionar</button>
+        </div>
+
+        <div class="kanban-board">
+            <div class="column" data-status="todo">
+                <div class="column-header">
+                    <h2>📋 A Fazer</h2> <span id="todoCount" class="badge">0</span>
+                </div>
+                <div class="task-list" id="todoList"></div>
+            </div>
+            <div class="column" data-status="doing">
+                <div class="column-header">
+                    <h2>⚙️ Fazendo</h2> <span id="doingCount" class="badge">0</span>
+                </div>
+                <div class="task-list" id="doingList"></div>
+            </div>
+            <div class="column" data-status="done">
+                <div class="column-header">
+                    <h2>✅ Feito</h2> <span id="doneCount" class="badge">0</span>
+                </div>
+                <div class="task-list" id="doneList"></div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
